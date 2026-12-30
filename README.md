@@ -17,27 +17,24 @@ The core front-end libraries/frameworks include the following:
 
 _Instructions are for Linux/Unix users._
 
-### 1. Install Node with NVM
+### Install Node with fnm
 
-- If you have not done so already, install Node. The best way I've found is to use the Node Version Manager. See instructions at https://github.com/nvm-sh/nvm.
+- If you have not done so already, install Node. The best way I've found is to use Fast Node Manager (`fnm`). See instructions at https://github.com/Schniz/fnm.
 - After Node installation, run `npm install` from the root project folder.
 
 Run the front-end server:
 
-```
+```bash
 npm run serve
 ```
 
 #### Automated Node Version Management
 
-`.nvmrc` If you have automated Node version managemetn set up with NVM, the `.nvmrc` file will be read when you `cd` into the directory and your Node version will change automagically.
+If you have automated Node version management set up with `fnm` (via the `--use-on-cd` shell flag), the `.node-version` or `.nvmrc` file will be read when you `cd` into the directory and your Node version will change automagically.
+
 
 ## Linting
 
 Install Prettier for VS Code: https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode
 
-## Testing
 
-### Client-side Testing: End-to-End Testing with Cypress
-
-With the app running, the Cypress tests will run with the command `npm run cypress`.
