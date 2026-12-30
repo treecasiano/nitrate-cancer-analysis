@@ -167,9 +167,11 @@ import ScatterChart from "@/components/ScatterChart.vue";
 // TODO: Try to clip the hexbins to shape of Wisconsin   https://www.npmjs.com/package/turf-clip
 
 const attribution =
-  '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>';
+  '&copy; <a href="https://stadiamaps.com/" target="_blank">Stadia Maps</a>, &copy; <a href="https://openmaptiles.org" target="_blank">OpenMapTiles</a> &copy; <a href="https://openstreetmap.org" target="_blank">OpenStreetMap</a>';
 const url =
-  "https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png";
+  "https://tiles.stadiamaps.com/tiles/alidade_smooth/{z}/{x}/{y}{r}.png";
+
+
 const defaultCenter = [44.6656476, -90.2436474];
 const defaultZoom = 7;
 const popupOptions = {
